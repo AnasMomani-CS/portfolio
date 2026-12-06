@@ -140,7 +140,7 @@ export const CV = {
           ],
         },
         {
-          head: "Mobile Application Development (Flutter & Dart)", sub: "U.S. Embassy Program – Digital Opportunity Trust (DOT) Jordan", meta: "December 2025 – April 2026",
+          head: "Mobile Application Development (Flutter & Dart)", sub: "U.S. Embassy Program – Digital Opportunity Trust (DOT) Jordan", meta: "December 2025 – May 2026",
           bullets: [
             ["Cross-Platform App Development:", "Built responsive Flutter applications, integrating REST APIs and Firebase (Auth, Firestore) for real-time data handling."],
             ["Hardware Integration:", "Implemented third-party packages to utilize device features such as Geolocation and Camera in real-world application scenarios."],

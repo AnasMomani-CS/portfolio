@@ -106,7 +106,7 @@ export const CONTENT = {
       items: [
         { id: "cayan", when: "Jun – Sep 2026", type: "Training", title: "A Flutter e-commerce app and its .NET Core API", org: "Cayan Solutions · Mobile Application Development, Flutter & Dart",
           points: ["Designed the prototypes and built the interactive frontend of an e-commerce app in Flutter and Dart.", "Wrote its REST API in C# and .NET Core with the Controller-Service pattern, DTOs and dependency injection.", "Connected the app to the API: JSON parsing, AutoMapper and structured logging with Serilog."] },
-        { id: "dot", when: "Dec 2025 – Apr 2026", type: "Training", title: "Real-time Flutter apps on Firebase", org: "U.S. Embassy Program · Digital Opportunity Trust (DOT) Jordan · Mobile Application Development, Flutter & Dart",
+        { id: "dot", when: "Dec 2025 – May 2026", type: "Training", title: "Real-time Flutter apps on Firebase", org: "U.S. Embassy Program · Digital Opportunity Trust (DOT) Jordan · Mobile Application Development, Flutter & Dart",
           points: ["Built responsive Flutter apps on REST APIs and Firebase Auth and Firestore for real-time data.", "Used third-party packages for device features: geolocation and the camera."] },
         { id: "bau", when: "2021 – 2025", type: "Education", title: "Bachelor of Computer Science", org: "Al-Balqa Applied University", points: [] },
       ],
@@ -234,7 +234,7 @@ export const CONTENT = {
       items: [
         { id: "cayan", when: "حزيران – أيلول 2026", type: "تدريب", title: "تطبيق تجارة إلكترونية بـ Flutter مع .NET Core API", org: "Cayan Solutions · تطوير تطبيقات الموبايل، Flutter و Dart",
           points: ["صمّمت النماذج الأولية وبنيت الواجهة التفاعلية لتطبيق تجارة إلكترونية باستخدام Flutter و Dart.", "كتبت الـ REST API الخاص به بـ C# و .NET Core، بنمط Controller-Service و DTOs وحقن التبعيات.", "ربطت التطبيق بالـ API: تحليل JSON و AutoMapper والتسجيل المنظّم عبر Serilog."] },
-        { id: "dot", when: "كانون الأول 2025 – نيسان 2026", type: "تدريب", title: "تطبيقات Flutter لحظية على Firebase", org: "برنامج السفارة الأمريكية · Digital Opportunity Trust (DOT) Jordan · تطوير تطبيقات الموبايل، Flutter و Dart",
+        { id: "dot", when: "كانون الأول 2025 – أيار 2026", type: "تدريب", title: "تطبيقات Flutter لحظية على Firebase", org: "برنامج السفارة الأمريكية · Digital Opportunity Trust (DOT) Jordan · تطوير تطبيقات الموبايل، Flutter و Dart",
           points: ["بنيت تطبيقات Flutter متجاوبة تعتمد على REST APIs و Firebase Auth و Firestore للبيانات اللحظية.", "استخدمت حزماً خارجية لميزات الجهاز: الموقع الجغرافي والكاميرا."] },
         { id: "bau", when: "2021 – 2025", type: "تعليم", title: "بكالوريوس علوم الحاسوب", org: "جامعة البلقاء التطبيقية", points: [] },
       ],
